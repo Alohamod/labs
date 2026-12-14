@@ -16,7 +16,7 @@ namespace lab7
             DbContextOptionsBuilder optionsBuilder)
         {
             optionsBuilder.UseNpgsql(
-                "Host=localhost;Port=5432;Database=lab7;Username=postgres;Password=");//пороль не скажу
+                "Host=localhost;Port=5432;Database=lab7;Username=postgres;Password=3007");//пороль не скажу
         }
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
